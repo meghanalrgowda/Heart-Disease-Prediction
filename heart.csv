@@ -1,0 +1,304 @@
+Age,Sex,Chest_pain,Blood_pressure,Cholestrol,Diabetes,Rest_ecg,Heart_rate,target
+63,M,3,145,233,Yes,0,150,Affected
+37,M,2,130,250,No,1,187,Affected
+41,F,1,130,204,No,0,172,Affected
+56,M,1,120,236,No,1,178,Affected
+57,F,0,120,354,No,1,163,Affected
+57,M,0,140,192,No,1,148,Affected
+56,F,1,140,294,No,0,153,Affected
+44,M,1,120,263,No,1,173,Affected
+52,M,2,172,199,Yes,1,162,Affected
+57,M,2,150,168,No,1,174,Affected
+54,M,0,140,239,No,1,160,Affected
+48,F,2,130,275,No,1,139,Affected
+49,M,1,130,266,No,1,171,Affected
+64,M,3,110,211,No,0,144,Affected
+58,F,3,150,283,Yes,0,162,Affected
+50,F,2,120,219,No,1,158,Affected
+58,F,2,120,340,No,1,172,Affected
+66,F,3,150,226,No,1,114,Affected
+43,M,0,150,247,No,1,171,Affected
+69,F,3,140,239,No,1,151,Affected
+59,M,0,135,234,No,1,161,Affected
+44,M,2,130,233,No,1,179,Affected
+42,M,0,140,226,No,1,178,Affected
+61,M,2,150,243,Yes,1,137,Affected
+40,M,3,140,199,No,1,178,Affected
+71,F,1,160,302,No,1,162,Affected
+59,M,2,150,212,Yes,1,157,Affected
+51,M,2,110,175,No,1,123,Affected
+65,F,2,140,417,Yes,0,157,Affected
+53,M,2,130,197,Yes,0,152,Affected
+41,F,1,105,198,No,1,168,Affected
+65,M,0,120,177,No,1,140,Affected
+44,M,1,130,219,No,0,188,Affected
+54,M,2,125,273,No,0,152,Affected
+51,M,3,125,213,No,0,125,Affected
+46,F,2,142,177,No,0,160,Affected
+54,F,2,135,304,Yes,1,170,Affected
+54,M,2,150,232,No,0,165,Affected
+65,F,2,155,269,No,1,148,Affected
+65,F,2,160,360,No,0,151,Affected
+51,F,2,140,308,No,0,142,Affected
+48,M,1,130,245,No,0,180,Affected
+45,M,0,104,208,No,0,148,Affected
+53,F,0,130,264,No,0,143,Affected
+39,M,2,140,321,No,0,182,Affected
+52,M,1,120,325,No,1,172,Affected
+44,M,2,140,235,No,0,180,Affected
+47,M,2,138,257,No,0,156,Affected
+53,F,2,128,216,No,0,115,Affected
+53,F,0,138,234,No,0,160,Affected
+51,F,2,130,256,No,0,149,Affected
+66,M,0,120,302,No,0,151,Affected
+62,M,2,130,231,No,1,146,Affected
+44,F,2,108,141,No,1,175,Affected
+63,F,2,135,252,No,0,172,Affected
+52,M,1,134,201,No,1,158,Affected
+48,M,0,122,222,No,0,186,Affected
+45,M,0,115,260,No,0,185,Affected
+34,M,3,118,182,No,0,174,Affected
+57,F,0,128,303,No,0,159,Affected
+71,F,2,110,265,Yes,0,130,Affected
+54,M,1,108,309,No,1,156,Affected
+52,M,3,118,186,No,0,190,Affected
+41,M,1,135,203,No,1,132,Affected
+58,M,2,140,211,Yes,0,165,Affected
+35,F,0,138,183,No,1,182,Affected
+51,M,2,100,222,No,1,143,Affected
+45,F,1,130,234,No,0,175,Affected
+44,M,1,120,220,No,1,170,Affected
+62,F,0,124,209,No,1,163,Affected
+54,M,2,120,258,No,0,147,Affected
+51,M,2,94,227,No,1,154,Affected
+29,M,1,130,204,No,0,202,Affected
+51,M,0,140,261,No,0,186,Affected
+43,F,2,122,213,No,1,165,Affected
+55,F,1,135,250,No,0,161,Affected
+51,M,2,125,245,Yes,0,166,Affected
+59,M,1,140,221,No,1,164,Affected
+52,M,1,128,205,Yes,1,184,Affected
+58,M,2,105,240,No,0,154,Affected
+41,M,2,112,250,No,1,179,Affected
+45,M,1,128,308,No,0,170,Affected
+60,F,2,102,318,No,1,160,Affected
+52,M,3,152,298,Yes,1,178,Affected
+42,F,0,102,265,No,0,122,Affected
+67,F,2,115,564,No,0,160,Affected
+68,M,2,118,277,No,1,151,Affected
+46,M,1,101,197,Yes,1,156,Affected
+54,F,2,110,214,No,1,158,Affected
+58,F,0,100,248,No,0,122,Affected
+48,M,2,124,255,Yes,1,175,Affected
+57,M,0,132,207,No,1,168,Affected
+52,M,2,138,223,No,1,169,Affected
+54,F,1,132,288,Yes,0,159,Affected
+45,F,1,112,160,No,1,138,Affected
+53,M,0,142,226,No,0,111,Affected
+62,F,0,140,394,No,0,157,Affected
+52,M,0,108,233,Yes,1,147,Affected
+43,M,2,130,315,No,1,162,Affected
+53,M,2,130,246,Yes,0,173,Affected
+42,M,3,148,244,No,0,178,Affected
+59,M,3,178,270,No,0,145,Affected
+63,F,1,140,195,No,1,179,Affected
+42,M,2,120,240,Yes,1,194,Affected
+50,M,2,129,196,No,1,163,Affected
+68,F,2,120,211,No,0,115,Affected
+69,M,3,160,234,Yes,0,131,Affected
+45,F,0,138,236,No,0,152,Affected
+50,F,1,120,244,No,1,162,Affected
+50,F,0,110,254,No,0,159,Affected
+64,F,0,180,325,No,1,154,Affected
+57,M,2,150,126,Yes,1,173,Affected
+64,F,2,140,313,No,1,133,Affected
+43,M,0,110,211,No,1,161,Affected
+55,M,1,130,262,No,1,155,Affected
+37,F,2,120,215,No,1,170,Affected
+41,M,2,130,214,No,0,168,Affected
+56,M,3,120,193,No,0,162,Affected
+46,F,1,105,204,No,1,172,Affected
+46,F,0,138,243,No,0,152,Affected
+64,F,0,130,303,No,1,122,Affected
+59,M,0,138,271,No,0,182,Affected
+41,F,2,112,268,No,0,172,Affected
+54,F,2,108,267,No,0,167,Affected
+39,F,2,94,199,No,1,179,Affected
+34,F,1,118,210,No,1,192,Affected
+47,M,0,112,204,No,1,143,Affected
+67,F,2,152,277,No,1,172,Affected
+52,F,2,136,196,No,0,169,Affected
+74,F,1,120,269,No,0,121,Affected
+54,F,2,160,201,No,1,163,Affected
+49,F,1,134,271,No,1,162,Affected
+42,M,1,120,295,No,1,162,Affected
+41,M,1,110,235,No,1,153,Affected
+41,F,1,126,306,No,1,163,Affected
+49,F,0,130,269,No,1,163,Affected
+60,F,2,120,178,Yes,1,96,Affected
+62,M,1,128,208,Yes,0,140,Affected
+57,M,0,110,201,No,1,126,Affected
+64,M,0,128,263,No,1,105,Affected
+51,F,2,120,295,No,0,157,Affected
+43,M,0,115,303,No,1,181,Affected
+42,F,2,120,209,No,1,173,Affected
+67,F,0,106,223,No,1,142,Affected
+76,F,2,140,197,No,2,116,Affected
+70,M,1,156,245,No,0,143,Affected
+44,F,2,118,242,No,1,149,Affected
+60,F,3,150,240,No,1,171,Affected
+44,M,2,120,226,No,1,169,Affected
+42,M,2,130,180,No,1,150,Affected
+66,M,0,160,228,No,0,138,Affected
+71,F,0,112,149,No,1,125,Affected
+64,M,3,170,227,No,0,155,Affected
+66,F,2,146,278,No,0,152,Affected
+39,F,2,138,220,No,1,152,Affected
+58,F,0,130,197,No,1,131,Affected
+47,M,2,130,253,No,1,179,Affected
+35,M,1,122,192,No,1,174,Affected
+58,M,1,125,220,No,1,144,Affected
+56,M,1,130,221,No,0,163,Affected
+56,M,1,120,240,No,1,169,Affected
+55,F,1,132,342,No,1,166,Affected
+41,M,1,120,157,No,1,182,Affected
+38,M,2,138,175,No,1,173,Affected
+38,M,2,138,175,No,1,173,Affected
+67,M,0,160,286,No,0,108,Not Affected
+67,M,0,120,229,No,0,129,Not Affected
+62,F,0,140,268,No,0,160,Not Affected
+63,M,0,130,254,No,0,147,Not Affected
+53,M,0,140,203,Yes,0,155,Not Affected
+56,M,2,130,256,Yes,0,142,Not Affected
+48,M,1,110,229,No,1,168,Not Affected
+58,M,1,120,284,No,0,160,Not Affected
+58,M,2,132,224,No,0,173,Not Affected
+60,M,0,130,206,No,0,132,Not Affected
+40,M,0,110,167,No,0,114,Not Affected
+60,M,0,117,230,Yes,1,160,Not Affected
+64,M,2,140,335,No,1,158,Not Affected
+43,M,0,120,177,No,0,120,Not Affected
+57,M,0,150,276,No,0,112,Not Affected
+55,M,0,132,353,No,1,132,Not Affected
+65,F,0,150,225,No,0,114,Not Affected
+61,F,0,130,330,No,0,169,Not Affected
+58,M,2,112,230,No,0,165,Not Affected
+50,M,0,150,243,No,0,128,Not Affected
+44,M,0,112,290,No,0,153,Not Affected
+60,M,0,130,253,No,1,144,Not Affected
+54,M,0,124,266,No,0,109,Not Affected
+50,M,2,140,233,No,1,163,Not Affected
+41,M,0,110,172,No,0,158,Not Affected
+51,F,0,130,305,No,1,142,Not Affected
+58,M,0,128,216,No,0,131,Not Affected
+54,M,0,120,188,No,1,113,Not Affected
+60,M,0,145,282,No,0,142,Not Affected
+60,M,2,140,185,No,0,155,Not Affected
+59,M,0,170,326,No,0,140,Not Affected
+46,M,2,150,231,No,1,147,Not Affected
+67,M,0,125,254,Yes,1,163,Not Affected
+62,M,0,120,267,No,1,99,Not Affected
+65,M,0,110,248,No,0,158,Not Affected
+44,M,0,110,197,No,0,177,Not Affected
+60,M,0,125,258,No,0,141,Not Affected
+58,M,0,150,270,No,0,111,Not Affected
+68,M,2,180,274,Yes,0,150,Not Affected
+62,F,0,160,164,No,0,145,Not Affected
+52,M,0,128,255,No,1,161,Not Affected
+59,M,0,110,239,No,0,142,Not Affected
+60,F,0,150,258,No,0,157,Not Affected
+49,M,2,120,188,No,1,139,Not Affected
+59,M,0,140,177,No,1,162,Not Affected
+57,M,2,128,229,No,0,150,Not Affected
+61,M,0,120,260,No,1,140,Not Affected
+39,M,0,118,219,No,1,140,Not Affected
+61,F,0,145,307,No,0,146,Not Affected
+56,M,0,125,249,Yes,0,144,Not Affected
+43,F,0,132,341,Yes,0,136,Not Affected
+62,F,2,130,263,No,1,97,Not Affected
+63,M,0,130,330,Yes,0,132,Not Affected
+65,M,0,135,254,No,0,127,Not Affected
+48,M,0,130,256,Yes,0,150,Not Affected
+63,F,0,150,407,No,0,154,Not Affected
+55,M,0,140,217,No,1,111,Not Affected
+65,M,3,138,282,Yes,0,174,Not Affected
+56,F,0,200,288,Yes,0,133,Not Affected
+54,M,0,110,239,No,1,126,Not Affected
+70,M,0,145,174,No,1,125,Not Affected
+62,M,1,120,281,No,0,103,Not Affected
+35,M,0,120,198,No,1,130,Not Affected
+59,M,3,170,288,No,0,159,Not Affected
+64,M,2,125,309,No,1,131,Not Affected
+47,M,2,108,243,No,1,152,Not Affected
+57,M,0,165,289,Yes,0,124,Not Affected
+55,M,0,160,289,No,0,145,Not Affected
+64,M,0,120,246,No,0,96,Not Affected
+70,M,0,130,322,No,0,109,Not Affected
+51,M,0,140,299,No,1,173,Not Affected
+58,M,0,125,300,No,0,171,Not Affected
+60,M,0,140,293,No,0,170,Not Affected
+77,M,0,125,304,No,0,162,Not Affected
+35,M,0,126,282,No,0,156,Not Affected
+70,M,2,160,269,No,1,112,Not Affected
+59,F,0,174,249,No,1,143,Not Affected
+64,M,0,145,212,No,0,132,Not Affected
+57,M,0,152,274,No,1,88,Not Affected
+56,M,0,132,184,No,0,105,Not Affected
+48,M,0,124,274,No,0,166,Not Affected
+56,F,0,134,409,No,0,150,Not Affected
+66,M,1,160,246,No,1,120,Not Affected
+54,M,1,192,283,No,0,195,Not Affected
+69,M,2,140,254,No,0,146,Not Affected
+51,M,0,140,298,No,1,122,Not Affected
+43,M,0,132,247,Yes,0,143,Not Affected
+62,F,0,138,294,Yes,1,106,Not Affected
+67,M,0,100,299,No,0,125,Not Affected
+59,M,3,160,273,No,0,125,Not Affected
+45,M,0,142,309,No,0,147,Not Affected
+58,M,0,128,259,No,0,130,Not Affected
+50,M,0,144,200,No,0,126,Not Affected
+62,F,0,150,244,No,1,154,Not Affected
+38,M,3,120,231,No,1,182,Not Affected
+66,F,0,178,228,Yes,1,165,Not Affected
+52,M,0,112,230,No,1,160,Not Affected
+53,M,0,123,282,No,1,95,Not Affected
+63,F,0,108,269,No,1,169,Not Affected
+54,M,0,110,206,No,0,108,Not Affected
+66,M,0,112,212,No,0,132,Not Affected
+55,F,0,180,327,No,2,117,Not Affected
+49,M,2,118,149,No,0,126,Not Affected
+54,M,0,122,286,No,0,116,Not Affected
+56,M,0,130,283,Yes,0,103,Not Affected
+46,M,0,120,249,No,0,144,Not Affected
+61,M,3,134,234,No,1,145,Not Affected
+67,M,0,120,237,No,1,71,Not Affected
+58,M,0,100,234,No,1,156,Not Affected
+47,M,0,110,275,No,0,118,Not Affected
+52,M,0,125,212,No,1,168,Not Affected
+58,M,0,146,218,No,1,105,Not Affected
+57,M,1,124,261,No,1,141,Not Affected
+58,F,1,136,319,Yes,0,152,Not Affected
+61,M,0,138,166,No,0,125,Not Affected
+42,M,0,136,315,No,1,125,Not Affected
+52,M,0,128,204,Yes,1,156,Not Affected
+59,M,2,126,218,Yes,1,134,Not Affected
+40,M,0,152,223,No,1,181,Not Affected
+61,M,0,140,207,No,0,138,Not Affected
+46,M,0,140,311,No,1,120,Not Affected
+59,M,3,134,204,No,1,162,Not Affected
+57,M,1,154,232,No,0,164,Not Affected
+57,M,0,110,335,No,1,143,Not Affected
+55,F,0,128,205,No,2,130,Not Affected
+61,M,0,148,203,No,1,161,Not Affected
+58,M,0,114,318,No,2,140,Not Affected
+58,F,0,170,225,Yes,0,146,Not Affected
+67,M,2,152,212,No,0,150,Not Affected
+44,M,0,120,169,No,1,144,Not Affected
+63,M,0,140,187,No,0,144,Not Affected
+63,F,0,124,197,No,1,136,Not Affected
+59,M,0,164,176,Yes,0,90,Not Affected
+57,F,0,140,241,No,1,123,Not Affected
+45,M,3,110,264,No,1,132,Not Affected
+68,M,0,144,193,Yes,1,141,Not Affected
+57,M,0,130,131,No,1,115,Not Affected
+57,F,1,130,236,No,0,174,Not Affected
